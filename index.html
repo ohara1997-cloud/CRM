@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dealbook CRM</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo">Dealbook</div>
+      </div>
+      <nav id="sidebar-nav" class="sidebar-nav"></nav>
+      <div class="sidebar-footer">
+        <a href="#" class="nav-link" id="sb-export-import">⚙ Export / Import</a>
+      </div>
+    </aside>
+    <main id="main-content" class="main-content"></main>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="js/util.js"></script>
+  <script src="js/gate.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/schema.js"></script>
+  <script src="js/records.js"></script>
+  <script src="js/seed.js"></script>
+  <script src="js/fieldtypes.js"></script>
+  <script src="js/picker.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/grid.js"></script>
+  <script src="js/record-detail.js"></script>
+  <script src="js/manage-fields.js"></script>
+  <script src="js/manage-tables.js"></script>
+  <script src="js/reports.js"></script>
+  <script src="js/dashboards.js"></script>
+  <script src="js/export-import.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    document.getElementById('sb-export-import').addEventListener('click', (e) => {
+      e.preventDefault();
+      App.navigate('export-import', {});
+    });
+  </script>
+</body>
+</html>
